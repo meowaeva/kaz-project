@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Қазақ ою-өрнек | Ұлттық нақыш</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Decorative background ornaments -->
+  <div class="bg-ornament bg-ornament--left" aria-hidden="true"></div>
+  <div class="bg-ornament bg-ornament--right" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="На главную">
+        <span class="logo__mark">❖</span>
+        <span class="logo__text">Qazaq Ornek</span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация">
+        <a href="#about">Мағынасы</a>
+        <a href="#gallery">Түрлері</a>
+        <a href="#patterns">Элементтер</a>
+        <a href="#history">Тарих</a>
+        <a href="#contact">Байланыс</a>
+      </nav>
+
+      <button class="btn btn--ghost header__btn" id="themeBtn" type="button" aria-label="Переключить тему">
+        🌙 Тема
+      </button>
+
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileMenu" id="mobileMenu" aria-hidden="true">
+      <a href="#about">Мағынасы</a>
+      <a href="#gallery">Түрлері</a>
+      <a href="#patterns">Элементтер</a>
+      <a href="#history">Тарих</a>
+      <a href="#contact">Байланыс</a>
+      <button class="btn btn--ghost" id="themeBtnMobile" type="button">🌙 Тема</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="badge">
+            <span class="dot"></span>
+            Ұлттық мұра • Қазақ ою-өрнек
+          </div>
+
+          <h1 class="title">
+            Қазақ <span class="accent">ою-өрнек</span> — мәдениет пен мағына тілі
+          </h1>
+
+          <p class="subtitle">
+            Ою-өрнек — тек әсемдік емес: ол табиғат, өмір, қорғаныш, береке туралы символдар жүйесі.
+            Бұл шағын сайтта негізгі түрлері, элементтері және қолданылуы көрсетіледі.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#gallery">Көру</a>
+            <a class="btn btn--soft" href="#about">Түсіндіру</a>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num">3</div>
+              <div class="stat__text">Негізгі бағыт</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">8+</div>
+              <div class="stat__text">Элемент мысалы</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">1</div>
+              <div class="stat__text">Жинақталған бет</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="card">
+            <div class="card__top">
+              <h3 class="card__title">«Қошқар мүйіз»</h3>
+              <p class="card__desc">Күш, береке, молшылық символы ретінде кең таралған мотив.</p>
+            </div>
+
+            <!-- PHOTO instead of SVG -->
+            <div class="orn-photo" role="img" aria-label="Фото орнамента Қошқар мүйіз">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/2/20/%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%B2%D0%B5%D1%80.jpg"
+                alt="Казахский войлочный ковер с орнаментальными мотивами"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="chips">
+              <span class="chip">Дәстүр</span>
+              <span class="chip">Символ</span>
+              <span class="chip">Ұлттық стиль</span>
+            </div>
+          </div>
+
+          <div class="hint">
+            Кеңес: төмен қарай сырғытып, бөлімдерді көр.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Ою-өрнектің мағынасы</h2>
+          <p class="section__sub">
+            Көп оюлардың атауы мен мазмұны табиғатпен, жануарлармен, тұрмыспен байланысты.
+          </p>
+        </div>
+
+        <div class="grid3">
+          <article class="info">
+            <h3>Табиғат</h3>
+            <p>Гүл, жапырақ, су, күн секілді бейнелер — өмір мен жаңаруды білдіреді.</p>
+          </article>
+          <article class="info">
+            <h3>Қорғаныш</h3>
+            <p>Көз тиюден сақтайды деген түсінік бар. Ою киімге, үй бұйымына салынады.</p>
+          </article>
+          <article class="info">
+            <h3>Береке</h3>
+            <p>Молшылық, табыс, күш — «мүйіз» тектес элементтерде жиі беріледі.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Негізгі түрлері</h2>
+          <p class="section__sub">Карточкаларды бассаң — қысқаша түсініктеме шығады.</p>
+        </div>
+
+        <div class="gallery">
+          <button class="tile" data-title="Қошқар мүйіз" data-text="Ең танымал мотивтердің бірі. Күш, молшылық, береке символы." type="button">
+            <span>Қошқар мүйіз</span>
+            <i>❖</i>
+          </button>
+
+          <button class="tile" data-title="Түйе табан" data-text="Тұрақтылық, жол, төзім мағынасына жақын мотив." type="button">
+            <span>Түйе табан</span>
+            <i>❖</i>
+          </button>
+
+          <button class="tile" data-title="Құс қанат" data-text="Еркіндік, биіктік, арман мен жеңілдік символикасы." type="button">
+            <span>Құс қанат</span>
+            <i>❖</i>
+          </button>
+
+          <button class="tile" data-title="Өркеш" data-text="Күш пен тірек, тұрмысқа жақын бейнелер арқылы беріледі." type="button">
+            <span>Өркеш</span>
+            <i>❖</i>
+          </button>
+
+          <button class="tile" data-title="Гүл ою" data-text="Жаңару, сұлулық, нәзіктік. Кілем, киім, әшекейлерде жиі кездеседі." type="button">
+            <span>Гүл ою</span>
+            <i>❖</i>
+          </button>
+
+          <button class="tile" data-title="Су өрнек" data-text="Тіршілік көзі, тазалық, ағым. Жиек/шекара элементі ретінде жиі қолданылады." type="button">
+            <span>Су өрнек</span>
+            <i>❖</i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATTERNS (NOW PHOTO SHOWCASE) -->
+    <section class="section" id="patterns">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Элементтер жинағы</h2>
+          <p class="section__sub">Батырмаларды бассаң — сол ою-өрнектің фотосы шығады.</p>
+        </div>
+
+        <div class="patternControls">
+          <button class="btn btn--soft" data-orn="horn" type="button">Қошқар мүйіз</button>
+          <button class="btn btn--soft" data-orn="bird" type="button">Құс қанаты</button>
+          <button class="btn btn--soft" data-orn="yurt1" type="button">Ою (киіз үй есігі)</button>
+          <button class="btn btn--soft" data-orn="yurt2" type="button">Ою (фрагмент)</button>
+          <button class="btn btn--soft" data-orn="clear" type="button">Тазалау</button>
+        </div>
+
+        <div class="ornStage" id="ornStage" aria-label="Орнамент фотосы">
+          <div class="ornStage__text">
+            <h3 id="ornTitle">Интерактив аймақ</h3>
+            <p id="ornDesc">Төмендегі батырмаларды басып, ою-өрнектің фотосын көр.</p>
+          </div>
+
+          <div class="ornStage__media">
+            <img
+              id="ornImg"
+              src="https://upload.wikimedia.org/wikipedia/commons/2/20/%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B9%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%B2%D0%B5%D1%80.jpg"
+              alt="Орнамент"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="section section--alt" id="history">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Ою-өрнек тарихынан</h2>
+          <p class="section__sub">Қысқаша: қайда қолданылды, қандай мағына берді, неге сақталды.</p>
+        </div>
+
+        <div class="historyGrid">
+          <article class="historyCard">
+            <h3>Құс қанаты</h3>
+            <p>
+              «Құс қанаты» оюы жайылған құс қанатының бейнесіне негізделген және еркіндік, қозғалыс пен рухани биіктікке ұмтылу идеяларымен байланысты. Символдық түсінікте құс жер мен аспан әлемінің арасындағы байланыстырушы ретінде қабылданады, сондықтан қанат бейнесі үмітпен, жеңілдікпен және адамның ішкі еркіндігімен астасады.<br><br>
+              Иілген сызықтар ұшу мен алға қозғалыс әсерін тудырып, даму мен арманға ұмтылуды, шектеулерді жеңуді білдіреді. Бұл ою әлемге ашықтық пен қоршаған ортамен үйлесімділікті жеткізеді.<br><br>
+              <b>Мағынасы: еркіндік, қозғалыс, ұмтылыс, шабыт, рухани көтерілу.</b>
+            </p>
+            <div class="historyMeta">
+              <span class="tag">Киім • Әшекей</span>
+              <span class="tag">Еркіндік</span>
+            </div>
+          </article>
+
+          <article class="historyCard">
+            <h3>Қошқар мүйіз</h3>
+            <p>
+              «Қошқар мүйіз» қазақ ою-өрнектерінің мағынасы терең түрлерінің бірі болып саналады. Оның қошқардың шиыршықталған мүйізіне ұқсас пішіні өмірлік күшті, қуатты және өмірдің үздіксіз қозғалысын білдіреді. Көшпелі мәдениеттің дәстүрлі дүниетанымында қошқар молшылықпен, әулеттің жалғасуымен және отбасының тұрақтылығымен байланыстырылған. Сондықтан бұл ою береке мен ішкі күштің белгісіне айналған.<br><br>
+              Шеңберленіп, үздіксіз жалғасатын сызық өмірдің циклдік сипатын — ұрпақ алмасуын, жаңаруды және тұрақты дамуды білдіреді. Бұл өрнек кеңістіктің ішіндегі үйлесімді сақтайтын, қорғаныш пен тұрақтылық сезімін беретін тұйық белгі іспетті.<br><br>
+              <b>Мағынасы: күш, өмірлік энергия, молшылық, ұрпақ жалғастығы, тұрақтылық.</b>
+            </p>
+            <div class="historyMeta">
+              <span class="tag">Киіз • Кілем</span>
+              <span class="tag">Береке</span>
+            </div>
+          </article>
+
+          <article class="historyCard">
+            <h3>Өркеш</h3>
+            <p>
+              «Өркеш» оюы түйенің өркеш бейнесіне негізделген және төзімділік пен өмірдің ауыртпалығына шыдамдылықты білдіреді. Көшпелі өмір салтында түйе ұзақ жолдың, сабыр мен күштің символы болғандықтан, бұл өрнек тұрақтылық пен сенімділікті меңзейді.<br><br>
+              Оюдың иілген, көтеріңкі пішіні өмірдегі қиындықтарды еңсеру мен алға жылжуды бейнелейді. Ол адамның ішкі беріктігін, сабырын және қиын жағдайларда тепе-теңдікті сақтай білуін білдіреді.<br><br>
+              <b>Мағынасы: төзімділік, шыдамдылық, тұрақтылық, күш, сенімділік.</b>
+            </p>
+            <div class="historyMeta">
+              <span class="tag">Төзімділік • Тұрақтылық</span>
+              <span class="tag">Күш</span>
+            </div>
+          </article>
+
+          <article class="historyCard">
+            <h3>Түйе табан</h3>
+            <p>
+              «Түйе табан» оюы түйенің ізін немесе табан пішінін бейнелейді. Ол жол, қозғалыс және ұзақ сапар ұғымдарымен байланысты. Дәстүрлі түсінікте бұл өрнек өмір жолының үздіксіздігін, алға басуды және мақсатқа жетуге деген табандылықты білдіреді.<br><br>
+              Қайталанатын пішіндер тұрақтылық пен сенімді қадамды символдайды. Бұл ою адамның өмір жолында сабыр сақтап, біртіндеп жетістікке жету идеясын жеткізеді.<br><br>
+              <b>Мағынасы: жол, қозғалыс, табандылық, тұрақтылық, шыдамдылық.</b>
+            </p>
+            <div class="historyMeta">
+              <span class="tag">Жол • Қозғалыс</span>
+              <span class="tag">Табандылық</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Кері байланыс</h2>
+          <p class="section__sub">Мына форма — үлгі. Жіберу түймесі тек демо хабар көрсетеді.</p>
+        </div>
+
+        <form class="form" id="contactForm">
+          <div class="field">
+            <label for="name">Атың</label>
+            <input id="name" name="name" placeholder="Мысалы: Yeva" required />
+          </div>
+          <div class="field">
+            <label for="topic">Тақырып</label>
+            <input id="topic" name="topic" placeholder="Мысалы: Ою-өрнек туралы сұрақ" required />
+          </div>
+          <div class="field field--full">
+            <label for="message">Хабарлама</label>
+            <textarea id="message" name="message" rows="4" placeholder="Жазыңыз..." required></textarea>
+          </div>
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">Жіберу</button>
+            <p class="form__note" id="formNote" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="logo logo--footer">
+          <span class="logo__mark">❖</span>
+          <span class="logo__text">Qazaq Ornek</span>
+        </div>
+        <p class="footer__text">Ұлттық өрнек — ұрпаққа қалған рухани код.</p>
+      </div>
+
+      <div class="footer__right">
+        <a href="#top">Жоғары ↑</a>
+        <span class="sep">•</span>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__overlay" data-close="true"></div>
+    <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Title</h3>
+      <p id="modalText">Text</p>
+      <button class="btn btn--primary" id="modalClose" type="button">Жабу</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
